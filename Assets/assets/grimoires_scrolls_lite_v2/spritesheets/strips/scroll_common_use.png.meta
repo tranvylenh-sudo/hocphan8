@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: 0cefb70872d285644ab6b2db8ad8cd89
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 203104476335516404
+    second: scroll_common_use_0
+  - first:
+      213: 6450588513337170459
+    second: scroll_common_use_1
+  - first:
+      213: 4588150029268312918
+    second: scroll_common_use_2
+  - first:
+      213: -5875221684721898920
+    second: scroll_common_use_3
+  - first:
+      213: -564723127805938646
+    second: scroll_common_use_4
+  - first:
+      213: 3011612317590036205
+    second: scroll_common_use_5
+  - first:
+      213: 8826532342329271431
+    second: scroll_common_use_6
+  - first:
+      213: 1126605939966373243
+    second: scroll_common_use_7
+  - first:
+      213: -6406586928342613498
+    second: scroll_common_use_8
+  - first:
+      213: 3334331950988148497
+    second: scroll_common_use_9
+  - first:
+      213: -5695592570219842933
+    second: scroll_common_use_10
+  - first:
+      213: -72724074046112999
+    second: scroll_common_use_11
+  - first:
+      213: 7318979597876968575
+    second: scroll_common_use_12
+  - first:
+      213: -3164273189321151684
+    second: scroll_common_use_13
+  - first:
+      213: 7731802832579596611
+    second: scroll_common_use_14
+  - first:
+      213: -2337889312357433775
+    second: scroll_common_use_15
+  - first:
+      213: 7714469488090291849
+    second: scroll_common_use_16
+  - first:
+      213: 5984331518611498066
+    second: scroll_common_use_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: scroll_common_use_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 7
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa2544f17291d200800000000000000
+      internalID: 203104476335516404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 8
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1a5da18318158950800000000000000
+      internalID: 6450588513337170459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 8
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6536cbe74226caf30800000000000000
+      internalID: 4588150029268312918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 7
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85aaa798105077ea0800000000000000
+      internalID: -5875221684721898920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_4
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 12
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24fdaaae43b928f0800000000000000
+      internalID: -564723127805938646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_5
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 12
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee152752756bc920800000000000000
+      internalID: 3011612317590036205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_6
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 12
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784680f76642e7a70800000000000000
+      internalID: 8826532342329271431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_7
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 16
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d6a85222282af00800000000000000
+      internalID: 1126605939966373243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_8
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 16
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6024a79d12b3717a0800000000000000
+      internalID: -6406586928342613498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_9
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 12
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f32ed4e3de54e20800000000000000
+      internalID: 3334331950988148497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_10
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 8
+        width: 118
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8231b2ebb035f0b0800000000000000
+      internalID: -5695592570219842933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_11
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bbcd707d1adfef0800000000000000
+      internalID: -72724074046112999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_12
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7cb9c9aa2d329560800000000000000
+      internalID: 7318979597876968575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_13
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b6832ac4e3614d0800000000000000
+      internalID: -3164273189321151684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_14
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 1
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341144d16b1ec4b60800000000000000
+      internalID: 7731802832579596611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_15
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15eb0cc9e062e8fd0800000000000000
+      internalID: -2337889312357433775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_16
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e163c502d4f0b60800000000000000
+      internalID: 7714469488090291849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: scroll_common_use_17
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25423015fcd9c0350800000000000000
+      internalID: 5984331518611498066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      scroll_common_use_0: 203104476335516404
+      scroll_common_use_1: 6450588513337170459
+      scroll_common_use_10: -5695592570219842933
+      scroll_common_use_11: -72724074046112999
+      scroll_common_use_12: 7318979597876968575
+      scroll_common_use_13: -3164273189321151684
+      scroll_common_use_14: 7731802832579596611
+      scroll_common_use_15: -2337889312357433775
+      scroll_common_use_16: 7714469488090291849
+      scroll_common_use_17: 5984331518611498066
+      scroll_common_use_2: 4588150029268312918
+      scroll_common_use_3: -5875221684721898920
+      scroll_common_use_4: -564723127805938646
+      scroll_common_use_5: 3011612317590036205
+      scroll_common_use_6: 8826532342329271431
+      scroll_common_use_7: 1126605939966373243
+      scroll_common_use_8: -6406586928342613498
+      scroll_common_use_9: 3334331950988148497
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

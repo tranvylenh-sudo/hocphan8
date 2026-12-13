@@ -1,0 +1,4160 @@
+fileFormatVersion: 2
+guid: 5a31e4f4fd554ea4cb2dc55807b66318
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6784762922918498279
+    second: king_slime_0
+  - first:
+      213: 5321327588225316196
+    second: king_slime_1
+  - first:
+      213: 3012372446671574198
+    second: king_slime_2
+  - first:
+      213: 3755250884304603414
+    second: king_slime_3
+  - first:
+      213: 4984957430477855789
+    second: king_slime_4
+  - first:
+      213: -7174931294688359094
+    second: king_slime_5
+  - first:
+      213: -2436494629912125803
+    second: king_slime_6
+  - first:
+      213: 5410858920235244524
+    second: king_slime_7
+  - first:
+      213: -267307733264822327
+    second: king_slime_8
+  - first:
+      213: -6084619771744264351
+    second: king_slime_9
+  - first:
+      213: 3122026445965316955
+    second: king_slime_10
+  - first:
+      213: -5310564428205244679
+    second: king_slime_11
+  - first:
+      213: -619717583463028272
+    second: king_slime_12
+  - first:
+      213: -300713941689969489
+    second: king_slime_13
+  - first:
+      213: -6089217503387594836
+    second: king_slime_14
+  - first:
+      213: 100520536630875454
+    second: king_slime_15
+  - first:
+      213: 5592032316854250164
+    second: king_slime_16
+  - first:
+      213: -3152202157944464957
+    second: king_slime_17
+  - first:
+      213: 1349646326121677770
+    second: king_slime_18
+  - first:
+      213: -275766755793806679
+    second: king_slime_19
+  - first:
+      213: -866825364245125176
+    second: king_slime_20
+  - first:
+      213: -6957455547154115177
+    second: king_slime_21
+  - first:
+      213: 7712592742651547395
+    second: king_slime_22
+  - first:
+      213: -2876150042738280636
+    second: king_slime_23
+  - first:
+      213: 6329668774634309784
+    second: king_slime_24
+  - first:
+      213: -414982743633225107
+    second: king_slime_25
+  - first:
+      213: -1525163592883557526
+    second: king_slime_26
+  - first:
+      213: -1965807909029137508
+    second: king_slime_27
+  - first:
+      213: -733090769016773337
+    second: king_slime_28
+  - first:
+      213: 5673238739304313253
+    second: king_slime_29
+  - first:
+      213: 2631015191460072017
+    second: king_slime_30
+  - first:
+      213: -5538035858977127690
+    second: king_slime_31
+  - first:
+      213: -8259123017686474768
+    second: king_slime_32
+  - first:
+      213: 4481967922790835161
+    second: king_slime_33
+  - first:
+      213: 7823697590274241597
+    second: king_slime_34
+  - first:
+      213: -7053666277549466659
+    second: king_slime_35
+  - first:
+      213: 7660887647771652272
+    second: king_slime_36
+  - first:
+      213: -7149188046319324294
+    second: king_slime_37
+  - first:
+      213: -1188816747856557438
+    second: king_slime_38
+  - first:
+      213: 6079734255659015693
+    second: king_slime_39
+  - first:
+      213: 7006473431599543935
+    second: king_slime_40
+  - first:
+      213: -7160012797452310930
+    second: king_slime_41
+  - first:
+      213: 4126702845974010769
+    second: king_slime_42
+  - first:
+      213: -2056303787998397086
+    second: king_slime_43
+  - first:
+      213: -6611331747914657614
+    second: king_slime_44
+  - first:
+      213: -282652633297391834
+    second: king_slime_45
+  - first:
+      213: -7868879077653815920
+    second: king_slime_46
+  - first:
+      213: -1183893873326810455
+    second: king_slime_47
+  - first:
+      213: -544002000471199468
+    second: king_slime_48
+  - first:
+      213: -1935853358974431484
+    second: king_slime_49
+  - first:
+      213: -2848533817657335500
+    second: king_slime_50
+  - first:
+      213: 3966020447502061075
+    second: king_slime_51
+  - first:
+      213: 233457864382494368
+    second: king_slime_52
+  - first:
+      213: 7815779570732036876
+    second: king_slime_53
+  - first:
+      213: 4540126767373893287
+    second: king_slime_54
+  - first:
+      213: 7467707821657154989
+    second: king_slime_55
+  - first:
+      213: 1620451699132788423
+    second: king_slime_56
+  - first:
+      213: 3626287875956546096
+    second: king_slime_57
+  - first:
+      213: 5285343566277101275
+    second: king_slime_58
+  - first:
+      213: 8780679683886916160
+    second: king_slime_59
+  - first:
+      213: 882786360575848538
+    second: king_slime_60
+  - first:
+      213: 5076603453016848292
+    second: king_slime_61
+  - first:
+      213: -8823956251565370701
+    second: king_slime_62
+  - first:
+      213: 2023302830151497638
+    second: king_slime_63
+  - first:
+      213: -8105905122037457514
+    second: king_slime_64
+  - first:
+      213: -4575184930884074782
+    second: king_slime_65
+  - first:
+      213: -396100634333566611
+    second: king_slime_66
+  - first:
+      213: 3959402440380761468
+    second: king_slime_67
+  - first:
+      213: 7552440656902881494
+    second: king_slime_68
+  - first:
+      213: 9057976858303023729
+    second: king_slime_69
+  - first:
+      213: -191689962776097164
+    second: king_slime_70
+  - first:
+      213: 6589928928710695976
+    second: king_slime_71
+  - first:
+      213: -5985097445282932990
+    second: king_slime_72
+  - first:
+      213: -3942771171564211703
+    second: king_slime_73
+  - first:
+      213: 6232511794400468751
+    second: king_slime_74
+  - first:
+      213: 6722486991108100271
+    second: king_slime_75
+  - first:
+      213: 4268252737681677103
+    second: king_slime_76
+  - first:
+      213: -2301225706962646609
+    second: king_slime_77
+  - first:
+      213: -4817657187281370680
+    second: king_slime_78
+  - first:
+      213: 1535473359759034705
+    second: king_slime_79
+  - first:
+      213: 537196750300195229
+    second: king_slime_80
+  - first:
+      213: -4419517676423075937
+    second: king_slime_81
+  - first:
+      213: -4796695149359290459
+    second: king_slime_82
+  - first:
+      213: -1527080995811840212
+    second: king_slime_83
+  - first:
+      213: -4229721054876300880
+    second: king_slime_84
+  - first:
+      213: -2286146041735513406
+    second: king_slime_85
+  - first:
+      213: -1402886389592881578
+    second: king_slime_86
+  - first:
+      213: 5805724959196159338
+    second: king_slime_87
+  - first:
+      213: 9049228128572113577
+    second: king_slime_88
+  - first:
+      213: -2264658732525911361
+    second: king_slime_89
+  - first:
+      213: 1965874713774256585
+    second: king_slime_90
+  - first:
+      213: -8453559490264759058
+    second: king_slime_91
+  - first:
+      213: 86102140916304166
+    second: king_slime_92
+  - first:
+      213: -1480166717092376078
+    second: king_slime_93
+  - first:
+      213: -5830882665005635248
+    second: king_slime_94
+  - first:
+      213: -7554231651936981985
+    second: king_slime_95
+  - first:
+      213: 4091029693583915175
+    second: king_slime_96
+  - first:
+      213: -3354697509897970651
+    second: king_slime_97
+  - first:
+      213: -6406241835969011643
+    second: king_slime_98
+  - first:
+      213: 1985074117714774783
+    second: king_slime_99
+  - first:
+      213: 7152114979078864151
+    second: king_slime_100
+  - first:
+      213: 4226700967053369204
+    second: king_slime_101
+  - first:
+      213: 646687114452232204
+    second: king_slime_102
+  - first:
+      213: 798002388845364121
+    second: king_slime_103
+  - first:
+      213: 5055253529597992665
+    second: king_slime_104
+  - first:
+      213: 6798044007140341484
+    second: king_slime_105
+  - first:
+      213: -7510846148359239421
+    second: king_slime_106
+  - first:
+      213: 3539831896021326857
+    second: king_slime_107
+  - first:
+      213: -2999366947978816687
+    second: king_slime_108
+  - first:
+      213: -6904034622967749097
+    second: king_slime_109
+  - first:
+      213: -264695319386646126
+    second: king_slime_110
+  - first:
+      213: 5760665697728349208
+    second: king_slime_111
+  - first:
+      213: -4139641279387597481
+    second: king_slime_112
+  - first:
+      213: 3549921258347881535
+    second: king_slime_113
+  - first:
+      213: -5582696738188003453
+    second: king_slime_114
+  - first:
+      213: -5221341432097789225
+    second: king_slime_115
+  - first:
+      213: 8352343180335841941
+    second: king_slime_116
+  - first:
+      213: -92103830493930519
+    second: king_slime_117
+  - first:
+      213: -5291075347430417796
+    second: king_slime_118
+  - first:
+      213: 7488664492172897461
+    second: king_slime_119
+  - first:
+      213: 7211179366096279705
+    second: king_slime_120
+  - first:
+      213: -21365889978256946
+    second: king_slime_121
+  - first:
+      213: 596965362466250989
+    second: king_slime_122
+  - first:
+      213: -5970559813437965082
+    second: king_slime_123
+  - first:
+      213: -3625271517948119192
+    second: king_slime_124
+  - first:
+      213: -2439152917611871559
+    second: king_slime_125
+  - first:
+      213: -387473602853807326
+    second: king_slime_126
+  - first:
+      213: 4755481585069477674
+    second: king_slime_127
+  - first:
+      213: -8568588077415953124
+    second: king_slime_128
+  - first:
+      213: 8197951908955693093
+    second: king_slime_129
+  - first:
+      213: -3930762481400186050
+    second: king_slime_130
+  - first:
+      213: -9201750547665063062
+    second: king_slime_131
+  - first:
+      213: -9222949764964778245
+    second: king_slime_132
+  - first:
+      213: 7421689694933210666
+    second: king_slime_133
+  - first:
+      213: -5808001460446042354
+    second: king_slime_134
+  - first:
+      213: -9070970706118457575
+    second: king_slime_135
+  - first:
+      213: 506263334830804648
+    second: king_slime_136
+  - first:
+      213: 3471549360693326573
+    second: king_slime_137
+  - first:
+      213: 2546087477780668856
+    second: king_slime_138
+  - first:
+      213: -8205705255811034505
+    second: king_slime_139
+  - first:
+      213: -5023192479781540642
+    second: king_slime_140
+  - first:
+      213: 1719298626482280621
+    second: king_slime_141
+  - first:
+      213: 3241097511431756525
+    second: king_slime_142
+  - first:
+      213: 6956345682548743594
+    second: king_slime_143
+  - first:
+      213: 6849801205977956956
+    second: king_slime_144
+  - first:
+      213: 3729447480166555589
+    second: king_slime_145
+  - first:
+      213: -1315915808225025649
+    second: king_slime_146
+  - first:
+      213: -8108377092789703221
+    second: king_slime_147
+  - first:
+      213: 3060466440799157278
+    second: king_slime_148
+  - first:
+      213: 6213601241469769346
+    second: king_slime_149
+  - first:
+      213: -3080157424577797489
+    second: king_slime_150
+  - first:
+      213: -5094991891344291891
+    second: king_slime_151
+  - first:
+      213: 8780454865973917821
+    second: king_slime_152
+  - first:
+      213: -4775391180527562607
+    second: king_slime_153
+  - first:
+      213: 1808196208461870317
+    second: king_slime_154
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: king_slime_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1471
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef4cc16ee1582e50800000000000000
+      internalID: 6784762922918498279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1471
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465f7a57f3729d940800000000000000
+      internalID: 5321327588225316196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_2
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1471
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4980fa7c81ec920800000000000000
+      internalID: 3012372446671574198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1471
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619827978c45d1430800000000000000
+      internalID: 3755250884304603414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_4
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1471
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c93102f502e2540800000000000000
+      internalID: 4984957430477855789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_5
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1471
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d444c70068d6c90800000000000000
+      internalID: -7174931294688359094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_6
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1407
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ed0fe0b05df2ed0800000000000000
+      internalID: -2436494629912125803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_7
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1407
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb106e158b371b40800000000000000
+      internalID: 5410858920235244524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_8
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1407
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf090968055a4cf0800000000000000
+      internalID: -267307733264822327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_9
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1407
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f5dd72e861f8ba0800000000000000
+      internalID: -6084619771744264351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_10
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1407
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53532be28aa35b20800000000000000
+      internalID: 3122026445965316955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_11
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1407
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe30040ac51d46b0800000000000000
+      internalID: -5310564428205244679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_12
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1343
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d96f9824225667f0800000000000000
+      internalID: -619717583463028272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_13
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1343
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4df866346a3dbf0800000000000000
+      internalID: -300713941689969489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_14
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1343
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafcd7651f0ce7ba0800000000000000
+      internalID: -6089217503387594836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_15
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1343
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35d38e35ee156100800000000000000
+      internalID: 100520536630875454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1343
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba2a9aa3c3ea9d40800000000000000
+      internalID: 5592032316854250164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_17
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1343
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c91083a6d02144d0800000000000000
+      internalID: -3152202157944464957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_18
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1279
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3c4e0de28eab210800000000000000
+      internalID: 1349646326121677770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_19
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1279
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa5c00c8974c2cf0800000000000000
+      internalID: -275766755793806679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_20
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1279
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7eed18cea68f3f0800000000000000
+      internalID: -866825364245125176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_21
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1279
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795de43ca07227f90800000000000000
+      internalID: -6957455547154115177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_22
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1279
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f40038c32a80b60800000000000000
+      internalID: 7712592742651547395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_23
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1279
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4473cdd46ccd518d0800000000000000
+      internalID: -2876150042738280636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_24
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1215
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898c5f9e63087d750800000000000000
+      internalID: 6329668774634309784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_25
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1215
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a13d1b46fad3af0800000000000000
+      internalID: -414982743633225107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_26
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1224
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b21ddfac785dae0800000000000000
+      internalID: -1525163592883557526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_27
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1215
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c933aad3f1c08b4e0800000000000000
+      internalID: -1965807909029137508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_28
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1215
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72523a464d983d5f0800000000000000
+      internalID: -733090769016773337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_29
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1215
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1f73643946bbe40800000000000000
+      internalID: 5673238739304313253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_30
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1215
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a42ad706e338420800000000000000
+      internalID: 2631015191460072017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_31
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1151
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f20b406ab1f423b0800000000000000
+      internalID: -5538035858977127690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_32
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1151
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff9b86cf53b16d80800000000000000
+      internalID: -8259123017686474768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_33
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1160
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d3a4ac4416233e30800000000000000
+      internalID: 4481967922790835161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_34
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1151
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d343062b18b539c60800000000000000
+      internalID: 7823697590274241597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_35
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1151
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb138a74e75c1e90800000000000000
+      internalID: -7053666277549466659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_36
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1151
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b07b9df9b0f05a60800000000000000
+      internalID: 7660887647771652272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_37
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1151
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73faa2995bf8cc90800000000000000
+      internalID: -7149188046319324294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_38
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1087
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a89f86779708fe0800000000000000
+      internalID: -1188816747856557438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_39
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1087
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e545df71e8f5450800000000000000
+      internalID: 6079734255659015693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_40
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1096
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76f3b2d67efb3160800000000000000
+      internalID: 7006473431599543935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_41
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1087
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66aa9ccb4682ac90800000000000000
+      internalID: -7160012797452310930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_42
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 1087
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bdfdbcf5ef44930800000000000000
+      internalID: 4126702845974010769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_43
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1087
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26db01e799a8673e0800000000000000
+      internalID: -2056303787998397086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_44
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1087
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0d849bdc4df34a0800000000000000
+      internalID: -6611331747914657614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_45
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1023
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62fea757de0d31cf0800000000000000
+      internalID: -282652633297391834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_46
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 1023
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09dd0f38b202cc290800000000000000
+      internalID: -7868879077653815920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_47
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1032
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa18947bc6f19fe0800000000000000
+      internalID: -1183893873326810455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_48
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1023
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411ffc410115378f0800000000000000
+      internalID: -544002000471199468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_49
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1023
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f051960a77225e0800000000000000
+      internalID: -1935853358974431484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_50
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1023
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431e8d3c599f778d0800000000000000
+      internalID: -2848533817657335500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_51
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1023
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ecb4985922a0730800000000000000
+      internalID: 3966020447502061075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_52
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 959
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a63a84d0b86d3300800000000000000
+      internalID: 233457864382494368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_53
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 959
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03fc3c1c1a377c60800000000000000
+      internalID: 7815779570732036876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_54
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 959
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae30948d35c10f30800000000000000
+      internalID: 4540126767373893287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_55
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 959
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5e74cb2b0a2a760800000000000000
+      internalID: 7467707821657154989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_56
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 959
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ceec7e1c300d7610800000000000000
+      internalID: 1620451699132788423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_57
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 959
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a12bb3c99235230800000000000000
+      internalID: 3626287875956546096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_58
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 895
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6c7d778ff495940800000000000000
+      internalID: 5285343566277101275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_59
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 895
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042a19486ad3bd970800000000000000
+      internalID: 8780679683886916160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_60
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 904
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50feaa8489404c00800000000000000
+      internalID: 882786360575848538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_61
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 895
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a7379a81f7b37640800000000000000
+      internalID: 5076603453016848292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_62
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 895
+        width: 43
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2dbdf5a820b8580800000000000000
+      internalID: -8823956251565370701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_63
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 895
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7f8304437341c10800000000000000
+      internalID: 2023302830151497638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_64
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 895
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d10f90d3a028f80800000000000000
+      internalID: -8105905122037457514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_65
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 831
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e24fe4bb8da180c0800000000000000
+      internalID: -4575184930884074782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_66
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 831
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69ad3b5294c08af0800000000000000
+      internalID: -396100634333566611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_67
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 831
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75c5bdaa8f92f630800000000000000
+      internalID: 3959402440380761468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_68
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 831
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d00aed43c8afc860800000000000000
+      internalID: 7552440656902881494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_69
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 831
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a4cde16f564bd70800000000000000
+      internalID: 9057976858303023729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_70
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 831
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e09b59efaf65df0800000000000000
+      internalID: -191689962776097164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_71
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 767
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c1fda1271247b50800000000000000
+      internalID: 6589928928710695976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_72
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 767
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20710db7599a0fca0800000000000000
+      internalID: -5985097445282932990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_73
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 767
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902b34852867849c0800000000000000
+      internalID: -3942771171564211703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_74
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 767
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f1caba4745e7650800000000000000
+      internalID: 6232511794400468751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_75
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 767
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0de281d421b4d50800000000000000
+      internalID: 6722486991108100271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_76
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 767
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bda113041eb3b30800000000000000
+      internalID: 4268252737681677103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_77
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 703
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa98e7479676010e0800000000000000
+      internalID: -2301225706962646609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_78
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 703
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c18c7e205e342db0800000000000000
+      internalID: -4817657187281370680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_79
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 703
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159438aa2e81f4510800000000000000
+      internalID: 1535473359759034705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_80
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 703
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9923242991847700800000000000000
+      internalID: 537196750300195229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_81
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 703
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f972e32c618baa2c0800000000000000
+      internalID: -4419517676423075937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_82
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 703
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7a996fc27be6db0800000000000000
+      internalID: -4796695149359290459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_83
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 672
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fa265dce7becae0800000000000000
+      internalID: -1527080995811840212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_84
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 677
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b98b115c130d45c0800000000000000
+      internalID: -4229721054876300880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_85
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 639
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca70bd994af540e0800000000000000
+      internalID: -2286146041735513406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_86
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 639
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6560610f242f78ce0800000000000000
+      internalID: -1402886389592881578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_87
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 639
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d91802714129050800000000000000
+      internalID: 5805724959196159338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_88
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 639
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2830fb901559d70800000000000000
+      internalID: 9049228128572113577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_89
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 639
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb28e46a1e05290e0800000000000000
+      internalID: -2264658732525911361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_90
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 639
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1ff63f2a0384b10800000000000000
+      internalID: 1965874713774256585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_91
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 575
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee40327be6ceeaa80800000000000000
+      internalID: -8453559490264759058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_92
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 575
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62987b3e075e13100800000000000000
+      internalID: 86102140916304166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_93
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 575
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f15a5b8634657be0800000000000000
+      internalID: -1480166717092376078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_94
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 575
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0592b590c1b841fa0800000000000000
+      internalID: -5830882665005635248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_95
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 586
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ca84b265af92790800000000000000
+      internalID: -7554231651936981985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_96
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 575
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8f4a3c4d146c830800000000000000
+      internalID: 4091029693583915175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_97
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 585
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52cd4a18368b171d0800000000000000
+      internalID: -3354697509897970651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_98
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 575
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54022ddedf47817a0800000000000000
+      internalID: -6406241835969011643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_99
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 511
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa063784666c8b10800000000000000
+      internalID: 1985074117714774783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_100
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 511
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71dfeb01eaa614360800000000000000
+      internalID: 7152114979078864151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_101
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 511
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f1401b22248aa30800000000000000
+      internalID: 4226700967053369204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_102
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 522
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c086fb9118e79f800800000000000000
+      internalID: 646687114452232204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_103
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 511
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9938a05d1f2131b00800000000000000
+      internalID: 798002388845364121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_104
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 521
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de5a312d4ed72640800000000000000
+      internalID: 5055253529597992665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_105
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 511
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6b215c101875e50800000000000000
+      internalID: 6798044007140341484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_106
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 511
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309cf64e83d14c790800000000000000
+      internalID: -7510846148359239421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_107
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 447
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cd2f6ca52002130800000000000000
+      internalID: 3539831896021326857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_108
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 447
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153dca2f6ab1066d0800000000000000
+      internalID: -2999366947978816687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_109
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 447
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716620de611ff20a0800000000000000
+      internalID: -6904034622967749097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_110
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 383
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299104a620d935cf0800000000000000
+      internalID: -264695319386646126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_111
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 383
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81440e64eeef1ff40800000000000000
+      internalID: 5760665697728349208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_112
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 383
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7550f8c603a0d86c0800000000000000
+      internalID: -4139641279387597481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_113
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 319
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34ee60839ad34130800000000000000
+      internalID: 3549921258347881535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_114
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 319
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 387729f15e64682b0800000000000000
+      internalID: -5582696738188003453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_115
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 319
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da28c0a1a11a87b0800000000000000
+      internalID: -5221341432097789225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_116
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 255
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5920312bedb79e370800000000000000
+      internalID: 8352343180335841941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_117
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 255
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebd4fcdd08c8bef0800000000000000
+      internalID: -92103830493930519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_118
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 255
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a559c31035296b0800000000000000
+      internalID: -5291075347430417796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_119
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 191
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bceb02dda41de760800000000000000
+      internalID: 7488664492172897461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_120
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 191
+        width: 41
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9989bcf4d61431460800000000000000
+      internalID: 7211179366096279705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_121
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 191
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1398516d714bff0800000000000000
+      internalID: -21365889978256946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_122
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 191
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de0630595d8d84800800000000000000
+      internalID: 596965362466250989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_123
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 191
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecbec9ab7f442da0800000000000000
+      internalID: -5970559813437965082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_124
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 191
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8677c5e03c270bdc0800000000000000
+      internalID: -3625271517948119192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_125
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 191
+        width: 49
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b203e83853662ed0800000000000000
+      internalID: -2439152917611871559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_126
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 191
+        width: 51
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bde06afca6f9af0800000000000000
+      internalID: -387473602853807326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_127
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 191
+        width: 55
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f4af55e4ddef140800000000000000
+      internalID: 4755481585069477674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_128
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 127
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d89faba82461980800000000000000
+      internalID: -8568588077415953124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_129
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 127
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5202a0b93d9f4c170800000000000000
+      internalID: 8197951908955693093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_130
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 127
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b75b769502379c0800000000000000
+      internalID: -3930762481400186050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_131
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 127
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63faae31a0dc4080800000000000000
+      internalID: -9201750547665063062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_132
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 127
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe7006dd00810080800000000000000
+      internalID: -9222949764964778245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_133
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 127
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26dbaba4732ff660800000000000000
+      internalID: 7421689694933210666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_134
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 127
+        width: 49
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07e92f9175d56fa0800000000000000
+      internalID: -5808001460446042354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_135
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 127
+        width: 51
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917c5dde3307d1280800000000000000
+      internalID: -9070970706118457575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_136
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 127
+        width: 55
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae056b12db960700800000000000000
+      internalID: 506263334830804648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_137
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 63
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de23c5020cb6d2030800000000000000
+      internalID: 3471549360693326573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_138
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 63
+        width: 41
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1ef204215855320800000000000000
+      internalID: 2546087477780668856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_139
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 63
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772d3d7ab8a7f1e80800000000000000
+      internalID: -8205705255811034505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_140
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 63
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc253cbd090a4ab0800000000000000
+      internalID: -5023192479781540642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_141
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 63
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da81b46ddfc2cd710800000000000000
+      internalID: 1719298626482280621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_142
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 63
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deada4bb301bafc20800000000000000
+      internalID: 3241097511431756525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_143
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 63
+        width: 49
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadd32fba87e98060800000000000000
+      internalID: 6956345682548743594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_144
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 63
+        width: 51
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52cb50b7e16f0f50800000000000000
+      internalID: 6849801205977956956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_145
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 63
+        width: 55
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf9dc749b8a1c330800000000000000
+      internalID: 3729447480166555589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_146
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 0
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f812d606b8decbde0800000000000000
+      internalID: -1315915808225025649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_147
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 0
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdea5f7ef1497f80800000000000000
+      internalID: -8108377092789703221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_148
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c76da4306f87a20800000000000000
+      internalID: 3060466440799157278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_149
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2865bb578652b3650800000000000000
+      internalID: 6213601241469769346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_150
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 0
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8222c744251145d0800000000000000
+      internalID: -3080157424577797489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_151
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 0
+        width: 45
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc78de68ed3fa49b0800000000000000
+      internalID: -5094991891344291891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_152
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 0
+        width: 49
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78b9b40e217ad970800000000000000
+      internalID: 8780454865973917821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_153
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 0
+        width: 51
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1901f1db5076abdb0800000000000000
+      internalID: -4775391180527562607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: king_slime_154
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 0
+        width: 55
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4f3911fd0081910800000000000000
+      internalID: 1808196208461870317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      king_slime_0: 6784762922918498279
+      king_slime_1: 5321327588225316196
+      king_slime_10: 3122026445965316955
+      king_slime_100: 7152114979078864151
+      king_slime_101: 4226700967053369204
+      king_slime_102: 646687114452232204
+      king_slime_103: 798002388845364121
+      king_slime_104: 5055253529597992665
+      king_slime_105: 6798044007140341484
+      king_slime_106: -7510846148359239421
+      king_slime_107: 3539831896021326857
+      king_slime_108: -2999366947978816687
+      king_slime_109: -6904034622967749097
+      king_slime_11: -5310564428205244679
+      king_slime_110: -264695319386646126
+      king_slime_111: 5760665697728349208
+      king_slime_112: -4139641279387597481
+      king_slime_113: 3549921258347881535
+      king_slime_114: -5582696738188003453
+      king_slime_115: -5221341432097789225
+      king_slime_116: 8352343180335841941
+      king_slime_117: -92103830493930519
+      king_slime_118: -5291075347430417796
+      king_slime_119: 7488664492172897461
+      king_slime_12: -619717583463028272
+      king_slime_120: 7211179366096279705
+      king_slime_121: -21365889978256946
+      king_slime_122: 596965362466250989
+      king_slime_123: -5970559813437965082
+      king_slime_124: -3625271517948119192
+      king_slime_125: -2439152917611871559
+      king_slime_126: -387473602853807326
+      king_slime_127: 4755481585069477674
+      king_slime_128: -8568588077415953124
+      king_slime_129: 8197951908955693093
+      king_slime_13: -300713941689969489
+      king_slime_130: -3930762481400186050
+      king_slime_131: -9201750547665063062
+      king_slime_132: -9222949764964778245
+      king_slime_133: 7421689694933210666
+      king_slime_134: -5808001460446042354
+      king_slime_135: -9070970706118457575
+      king_slime_136: 506263334830804648
+      king_slime_137: 3471549360693326573
+      king_slime_138: 2546087477780668856
+      king_slime_139: -8205705255811034505
+      king_slime_14: -6089217503387594836
+      king_slime_140: -5023192479781540642
+      king_slime_141: 1719298626482280621
+      king_slime_142: 3241097511431756525
+      king_slime_143: 6956345682548743594
+      king_slime_144: 6849801205977956956
+      king_slime_145: 3729447480166555589
+      king_slime_146: -1315915808225025649
+      king_slime_147: -8108377092789703221
+      king_slime_148: 3060466440799157278
+      king_slime_149: 6213601241469769346
+      king_slime_15: 100520536630875454
+      king_slime_150: -3080157424577797489
+      king_slime_151: -5094991891344291891
+      king_slime_152: 8780454865973917821
+      king_slime_153: -4775391180527562607
+      king_slime_154: 1808196208461870317
+      king_slime_16: 5592032316854250164
+      king_slime_17: -3152202157944464957
+      king_slime_18: 1349646326121677770
+      king_slime_19: -275766755793806679
+      king_slime_2: 3012372446671574198
+      king_slime_20: -866825364245125176
+      king_slime_21: -6957455547154115177
+      king_slime_22: 7712592742651547395
+      king_slime_23: -2876150042738280636
+      king_slime_24: 6329668774634309784
+      king_slime_25: -414982743633225107
+      king_slime_26: -1525163592883557526
+      king_slime_27: -1965807909029137508
+      king_slime_28: -733090769016773337
+      king_slime_29: 5673238739304313253
+      king_slime_3: 3755250884304603414
+      king_slime_30: 2631015191460072017
+      king_slime_31: -5538035858977127690
+      king_slime_32: -8259123017686474768
+      king_slime_33: 4481967922790835161
+      king_slime_34: 7823697590274241597
+      king_slime_35: -7053666277549466659
+      king_slime_36: 7660887647771652272
+      king_slime_37: -7149188046319324294
+      king_slime_38: -1188816747856557438
+      king_slime_39: 6079734255659015693
+      king_slime_4: 4984957430477855789
+      king_slime_40: 7006473431599543935
+      king_slime_41: -7160012797452310930
+      king_slime_42: 4126702845974010769
+      king_slime_43: -2056303787998397086
+      king_slime_44: -6611331747914657614
+      king_slime_45: -282652633297391834
+      king_slime_46: -7868879077653815920
+      king_slime_47: -1183893873326810455
+      king_slime_48: -544002000471199468
+      king_slime_49: -1935853358974431484
+      king_slime_5: -7174931294688359094
+      king_slime_50: -2848533817657335500
+      king_slime_51: 3966020447502061075
+      king_slime_52: 233457864382494368
+      king_slime_53: 7815779570732036876
+      king_slime_54: 4540126767373893287
+      king_slime_55: 7467707821657154989
+      king_slime_56: 1620451699132788423
+      king_slime_57: 3626287875956546096
+      king_slime_58: 5285343566277101275
+      king_slime_59: 8780679683886916160
+      king_slime_6: -2436494629912125803
+      king_slime_60: 882786360575848538
+      king_slime_61: 5076603453016848292
+      king_slime_62: -8823956251565370701
+      king_slime_63: 2023302830151497638
+      king_slime_64: -8105905122037457514
+      king_slime_65: -4575184930884074782
+      king_slime_66: -396100634333566611
+      king_slime_67: 3959402440380761468
+      king_slime_68: 7552440656902881494
+      king_slime_69: 9057976858303023729
+      king_slime_7: 5410858920235244524
+      king_slime_70: -191689962776097164
+      king_slime_71: 6589928928710695976
+      king_slime_72: -5985097445282932990
+      king_slime_73: -3942771171564211703
+      king_slime_74: 6232511794400468751
+      king_slime_75: 6722486991108100271
+      king_slime_76: 4268252737681677103
+      king_slime_77: -2301225706962646609
+      king_slime_78: -4817657187281370680
+      king_slime_79: 1535473359759034705
+      king_slime_8: -267307733264822327
+      king_slime_80: 537196750300195229
+      king_slime_81: -4419517676423075937
+      king_slime_82: -4796695149359290459
+      king_slime_83: -1527080995811840212
+      king_slime_84: -4229721054876300880
+      king_slime_85: -2286146041735513406
+      king_slime_86: -1402886389592881578
+      king_slime_87: 5805724959196159338
+      king_slime_88: 9049228128572113577
+      king_slime_89: -2264658732525911361
+      king_slime_9: -6084619771744264351
+      king_slime_90: 1965874713774256585
+      king_slime_91: -8453559490264759058
+      king_slime_92: 86102140916304166
+      king_slime_93: -1480166717092376078
+      king_slime_94: -5830882665005635248
+      king_slime_95: -7554231651936981985
+      king_slime_96: 4091029693583915175
+      king_slime_97: -3354697509897970651
+      king_slime_98: -6406241835969011643
+      king_slime_99: 1985074117714774783
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

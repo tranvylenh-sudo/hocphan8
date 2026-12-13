@@ -1,0 +1,2470 @@
+fileFormatVersion: 2
+guid: c67f201aaa4d4834c93f9efa46f148e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3861579366159045020
+    second: health_potion_0
+  - first:
+      213: 7163485329604838858
+    second: health_potion_1
+  - first:
+      213: -5528930280404077189
+    second: health_potion_2
+  - first:
+      213: 1241992847282127650
+    second: health_potion_3
+  - first:
+      213: -5784676813476432233
+    second: health_potion_4
+  - first:
+      213: -2344702716173408409
+    second: health_potion_5
+  - first:
+      213: 7386857530753383631
+    second: health_potion_6
+  - first:
+      213: 1731981038366517219
+    second: health_potion_7
+  - first:
+      213: 3721298627430050112
+    second: health_potion_8
+  - first:
+      213: -6766292139955940780
+    second: health_potion_9
+  - first:
+      213: -320088061711394980
+    second: health_potion_10
+  - first:
+      213: -792628395223265125
+    second: health_potion_11
+  - first:
+      213: -5369747487237684049
+    second: health_potion_12
+  - first:
+      213: 498632343362825066
+    second: health_potion_13
+  - first:
+      213: -4162678877304916923
+    second: health_potion_14
+  - first:
+      213: 5097549449986844074
+    second: health_potion_15
+  - first:
+      213: -2233831080017714563
+    second: health_potion_16
+  - first:
+      213: -6323675567687268727
+    second: health_potion_17
+  - first:
+      213: -4821300226453066538
+    second: health_potion_18
+  - first:
+      213: -2627946599732979042
+    second: health_potion_19
+  - first:
+      213: -7181818461449082966
+    second: health_potion_20
+  - first:
+      213: 1085492413421163087
+    second: health_potion_21
+  - first:
+      213: 5639149644653685069
+    second: health_potion_22
+  - first:
+      213: -2808406564718053746
+    second: health_potion_23
+  - first:
+      213: -766885744577150453
+    second: health_potion_24
+  - first:
+      213: -6673473841208406527
+    second: health_potion_25
+  - first:
+      213: -3323367862003252
+    second: health_potion_26
+  - first:
+      213: -4899619216346876927
+    second: health_potion_27
+  - first:
+      213: 6921187774217325609
+    second: health_potion_28
+  - first:
+      213: -1677158568789929816
+    second: health_potion_29
+  - first:
+      213: -7293379847668000612
+    second: health_potion_30
+  - first:
+      213: -8286502493360449232
+    second: health_potion_31
+  - first:
+      213: 7129679964924912058
+    second: health_potion_32
+  - first:
+      213: 4624571874707401936
+    second: health_potion_33
+  - first:
+      213: 4119324652266910798
+    second: health_potion_34
+  - first:
+      213: 544690203321830384
+    second: health_potion_35
+  - first:
+      213: -838693988878448400
+    second: health_potion_36
+  - first:
+      213: 6848009425062987382
+    second: health_potion_37
+  - first:
+      213: 8920570744839840099
+    second: health_potion_38
+  - first:
+      213: 8200291181434990024
+    second: health_potion_39
+  - first:
+      213: 2019724485042259361
+    second: health_potion_40
+  - first:
+      213: -1881322990511505618
+    second: health_potion_41
+  - first:
+      213: -558870679903574054
+    second: health_potion_42
+  - first:
+      213: -6339717868237565171
+    second: health_potion_43
+  - first:
+      213: 5530744236477432808
+    second: health_potion_44
+  - first:
+      213: 4122673589645859889
+    second: health_potion_45
+  - first:
+      213: 7206458013939676935
+    second: health_potion_46
+  - first:
+      213: 365732555225883483
+    second: health_potion_47
+  - first:
+      213: -1594629241045288081
+    second: health_potion_48
+  - first:
+      213: 2026375200219567508
+    second: health_potion_49
+  - first:
+      213: -4659435724729200148
+    second: health_potion_50
+  - first:
+      213: -1668539667703960463
+    second: health_potion_51
+  - first:
+      213: 4921689246114054527
+    second: health_potion_52
+  - first:
+      213: 4495439313074163663
+    second: health_potion_53
+  - first:
+      213: -2449945750089289295
+    second: health_potion_54
+  - first:
+      213: 9056770726260508758
+    second: health_potion_55
+  - first:
+      213: -7851671410291620678
+    second: health_potion_56
+  - first:
+      213: -5748922287305706501
+    second: health_potion_57
+  - first:
+      213: 7172485638414744248
+    second: health_potion_58
+  - first:
+      213: -5072868925149409607
+    second: health_potion_59
+  - first:
+      213: 7504503459414056955
+    second: health_potion_60
+  - first:
+      213: 5446125692061603312
+    second: health_potion_61
+  - first:
+      213: -1941869232598843440
+    second: health_potion_62
+  - first:
+      213: 1020301215953965219
+    second: health_potion_63
+  - first:
+      213: -1763981753039883738
+    second: health_potion_64
+  - first:
+      213: -6470460632440896201
+    second: health_potion_65
+  - first:
+      213: 57242878815652258
+    second: health_potion_66
+  - first:
+      213: -5837797245620832153
+    second: health_potion_67
+  - first:
+      213: -7058032385711565899
+    second: health_potion_68
+  - first:
+      213: 5160822392015643460
+    second: health_potion_69
+  - first:
+      213: -8678196526005313062
+    second: health_potion_70
+  - first:
+      213: -10266490299549718
+    second: health_potion_71
+  - first:
+      213: -8945408552302207118
+    second: health_potion_72
+  - first:
+      213: 2206444696029868920
+    second: health_potion_73
+  - first:
+      213: 3834457112584908870
+    second: health_potion_74
+  - first:
+      213: -834137387337462685
+    second: health_potion_75
+  - first:
+      213: -4845181714647312398
+    second: health_potion_76
+  - first:
+      213: -946847080637823615
+    second: health_potion_77
+  - first:
+      213: -8420955049386918941
+    second: health_potion_78
+  - first:
+      213: -6866113458184159247
+    second: health_potion_79
+  - first:
+      213: 8994818902802900681
+    second: health_potion_80
+  - first:
+      213: 6045978177280978734
+    second: health_potion_81
+  - first:
+      213: -8814040548049242083
+    second: health_potion_82
+  - first:
+      213: 5092644287973945739
+    second: health_potion_83
+  - first:
+      213: -2146880188777838308
+    second: health_potion_84
+  - first:
+      213: 4700822703941209611
+    second: health_potion_85
+  - first:
+      213: 1230518928901633469
+    second: health_potion_86
+  - first:
+      213: -882295857419524154
+    second: health_potion_87
+  - first:
+      213: 1665690398113568012
+    second: health_potion_88
+  - first:
+      213: -366124787765549777
+    second: health_potion_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: health_potion_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 252
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9153e759f5179530800000000000000
+      internalID: 3861579366159045020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_1
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 253
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac581d814ffc96360800000000000000
+      internalID: 7163485329604838858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_2
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 253
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b753d98143b4543b0800000000000000
+      internalID: -5528930280404077189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_3
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 252
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223c3db0ae17c3110800000000000000
+      internalID: 1241992847282127650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 251
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7967c403613b8bfa0800000000000000
+      internalID: -5784676813476432233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_5
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 251
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767279a6d41f57fd0800000000000000
+      internalID: -2344702716173408409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_6
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 204
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc79f679c3638660800000000000000
+      internalID: 7386857530753383631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 241
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e76c85f39b390810800000000000000
+      internalID: 1731981038366517219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_8
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 205
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049ed17a265b4a330800000000000000
+      internalID: 3721298627430050112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 241
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4529867e52d4912a0800000000000000
+      internalID: -6766292139955940780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_10
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 205
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5759d09a91de8bf0800000000000000
+      internalID: -320088061711394980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_11
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 241
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9054df8ca40005f0800000000000000
+      internalID: -792628395223265125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_12
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 204
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4c6a94c13da75b0800000000000000
+      internalID: -5369747487237684049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_13
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 241
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b69a3797f7be600800000000000000
+      internalID: 498632343362825066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_14
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 234
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544f73cad913b36c0800000000000000
+      internalID: -4162678877304916923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_15
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 204
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5247f77322eb640800000000000000
+      internalID: 5097549449986844074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_16
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 241
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d722153d776dff0e0800000000000000
+      internalID: -2233831080017714563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 232
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9860f21539acd38a0800000000000000
+      internalID: -6323675567687268727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_18
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 204
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc21c60dfc471db0800000000000000
+      internalID: -4821300226453066538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_19
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 232
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a5832bd78a78bd0800000000000000
+      internalID: -2627946599732979042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_20
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 231
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa72cf3092e055c90800000000000000
+      internalID: -7181818461449082966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_21
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 204
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42995c4991701f00800000000000000
+      internalID: 1085492413421163087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_22
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 204
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d496adc69b8424e40800000000000000
+      internalID: 5639149644653685069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_23
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 204
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86fa15eb198609d0800000000000000
+      internalID: -2808406564718053746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_24
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 204
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b020b2b7a797b55f0800000000000000
+      internalID: -766885744577150453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_25
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 204
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e49e426ee0363a0800000000000000
+      internalID: -6673473841208406527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_26
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 204
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9902f1a6134fff0800000000000000
+      internalID: -3323367862003252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_27
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10477f2384e010cb0800000000000000
+      internalID: -4899619216346876927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_28
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c00025c9ffc0060800000000000000
+      internalID: 6921187774217325609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_29
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0164bea2989b8e0800000000000000
+      internalID: -1677158568789929816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_30
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9891c7aba5b8ca90800000000000000
+      internalID: -7293379847668000612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_31
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0399cd4d2ed600d80800000000000000
+      internalID: -8286502493360449232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1a1974726b1f260800000000000000
+      internalID: 7129679964924912058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_33
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc62363e97cd2040800000000000000
+      internalID: 4624571874707401936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44f0e432f7ca2930800000000000000
+      internalID: 4119324652266910798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_35
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb02a1aad02f8700800000000000000
+      internalID: 544690203321830384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_36
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f805adb24c5c54f0800000000000000
+      internalID: -838693988878448400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_37
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676086f2a44090f50800000000000000
+      internalID: 6848009425062987382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_38
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 193
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361abe744db3ccb70800000000000000
+      internalID: 8920570744839840099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_39
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 156
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd633ce1694dc170800000000000000
+      internalID: 8200291181434990024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_40
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 157
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a54a1bd7b0870c10800000000000000
+      internalID: 2019724485042259361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_41
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 156
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f39c235b234e5e0800000000000000
+      internalID: -1881322990511505618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_42
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 155
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad767f0e31e7e38f0800000000000000
+      internalID: -558870679903574054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_43
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 145
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d03d087203cc408a0800000000000000
+      internalID: -6339717868237565171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_44
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 145
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3c6c6749621cc40800000000000000
+      internalID: 5530744236477432808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_45
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 115
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cd9b379cda63930800000000000000
+      internalID: 4122673589645859889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_46
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 145
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70734a9d16b720460800000000000000
+      internalID: 7206458013939676935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_47
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 145
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b53e80d32d7531500800000000000000
+      internalID: 365732555225883483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_48
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 108
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b7b0b672dbed9e0800000000000000
+      internalID: -1594629241045288081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_49
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 114
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4959fb622812f1c10800000000000000
+      internalID: 2026375200219567508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_50
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 110
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce150c525eb565fb0800000000000000
+      internalID: -4659435724729200148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_51
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 97
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17c6bd4330828d8e0800000000000000
+      internalID: -1668539667703960463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_52
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 106
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f710d790b4a5d4440800000000000000
+      internalID: 4921689246114054527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_53
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf8c15cc32036e30800000000000000
+      internalID: 4495439313074163663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_54
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 115
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b133f6125b000ed0800000000000000
+      internalID: -2449945750089289295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_55
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6580aee9dfc10bd70800000000000000
+      internalID: 9056770726260508758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_56
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 115
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab44a78c372490390800000000000000
+      internalID: -7851671410291620678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_57
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 118
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf331d783a9b730b0800000000000000
+      internalID: -5748922287305706501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_58
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 115
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba3d4acfa9c98360800000000000000
+      internalID: 7172485638414744248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_59
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be0a5cf69c8999b0800000000000000
+      internalID: -5072868925149409607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_60
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 115
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff9012c22a552860800000000000000
+      internalID: 7504503459414056955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_61
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5d57d4676849b40800000000000000
+      internalID: 5446125692061603312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_62
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 49
+        width: 23
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df7faea8381d05e0800000000000000
+      internalID: -1941869232598843440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_63
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 99
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0d5d4dc86d82e00800000000000000
+      internalID: 1020301215953965219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_64
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 107
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62279cb01f31587e0800000000000000
+      internalID: -1763981753039883738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_65
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 102
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7350636365e4436a0800000000000000
+      internalID: -6470460632440896201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_66
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 109
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a94ab1581e5bc000800000000000000
+      internalID: 57242878815652258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_67
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 106
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7683408c55afbfea0800000000000000
+      internalID: -5837797245620832153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_68
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 97
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b39574b0f4dc0e90800000000000000
+      internalID: -7058032385711565899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_69
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 97
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44369f05f9cee9740800000000000000
+      internalID: 5160822392015643460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_70
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 97
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1ac681d3ad09780800000000000000
+      internalID: -8678196526005313062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_71
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 97
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7fa947ea68bdff0800000000000000
+      internalID: -10266490299549718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_72
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 98
+        width: 32
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f194501568bd380800000000000000
+      internalID: -8945408552302207118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_73
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 98
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873b763c2cdde9e10800000000000000
+      internalID: 2206444696029868920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_74
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 98
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640f7169d6ab63530800000000000000
+      internalID: 3834457112584908870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_75
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 98
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36cc0e5377c8c64f0800000000000000
+      internalID: -834137387337462685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_76
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 98
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f79a32c6e472ccb0800000000000000
+      internalID: -4845181714647312398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_77
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 72
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18587f5c89f1cd2f0800000000000000
+      internalID: -946847080637823615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_78
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 62
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebb2cbaff1c22b80800000000000000
+      internalID: -8420955049386918941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_79
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 49
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff7761203aa6b0a0800000000000000
+      internalID: -6866113458184159247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_80
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 49
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c62980b22404dc70800000000000000
+      internalID: 8994818902802900681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_81
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 49
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fa8988e11a7e350800000000000000
+      internalID: 6045978177280978734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_82
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18b2a102dc3ea580800000000000000
+      internalID: -8814040548049242083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_83
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 49
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81fb187ff4bca640800000000000000
+      internalID: 5092644287973945739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_84
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 0
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19c29cc7dfb432e0800000000000000
+      internalID: -2146880188777838308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_85
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 49
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ec18cd75dac3140800000000000000
+      internalID: 4700822703941209611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_86
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5739e327ea31110800000000000000
+      internalID: 1230518928901633469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_87
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7e5bf979471c3f0800000000000000
+      internalID: -882295857419524154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_88
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0596558798bd1710800000000000000
+      internalID: 1665690398113568012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: health_potion_89
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 1
+        width: 23
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25e4c102734beaf0800000000000000
+      internalID: -366124787765549777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      health_potion_0: 3861579366159045020
+      health_potion_1: 7163485329604838858
+      health_potion_10: -320088061711394980
+      health_potion_11: -792628395223265125
+      health_potion_12: -5369747487237684049
+      health_potion_13: 498632343362825066
+      health_potion_14: -4162678877304916923
+      health_potion_15: 5097549449986844074
+      health_potion_16: -2233831080017714563
+      health_potion_17: -6323675567687268727
+      health_potion_18: -4821300226453066538
+      health_potion_19: -2627946599732979042
+      health_potion_2: -5528930280404077189
+      health_potion_20: -7181818461449082966
+      health_potion_21: 1085492413421163087
+      health_potion_22: 5639149644653685069
+      health_potion_23: -2808406564718053746
+      health_potion_24: -766885744577150453
+      health_potion_25: -6673473841208406527
+      health_potion_26: -3323367862003252
+      health_potion_27: -4899619216346876927
+      health_potion_28: 6921187774217325609
+      health_potion_29: -1677158568789929816
+      health_potion_3: 1241992847282127650
+      health_potion_30: -7293379847668000612
+      health_potion_31: -8286502493360449232
+      health_potion_32: 7129679964924912058
+      health_potion_33: 4624571874707401936
+      health_potion_34: 4119324652266910798
+      health_potion_35: 544690203321830384
+      health_potion_36: -838693988878448400
+      health_potion_37: 6848009425062987382
+      health_potion_38: 8920570744839840099
+      health_potion_39: 8200291181434990024
+      health_potion_4: -5784676813476432233
+      health_potion_40: 2019724485042259361
+      health_potion_41: -1881322990511505618
+      health_potion_42: -558870679903574054
+      health_potion_43: -6339717868237565171
+      health_potion_44: 5530744236477432808
+      health_potion_45: 4122673589645859889
+      health_potion_46: 7206458013939676935
+      health_potion_47: 365732555225883483
+      health_potion_48: -1594629241045288081
+      health_potion_49: 2026375200219567508
+      health_potion_5: -2344702716173408409
+      health_potion_50: -4659435724729200148
+      health_potion_51: -1668539667703960463
+      health_potion_52: 4921689246114054527
+      health_potion_53: 4495439313074163663
+      health_potion_54: -2449945750089289295
+      health_potion_55: 9056770726260508758
+      health_potion_56: -7851671410291620678
+      health_potion_57: -5748922287305706501
+      health_potion_58: 7172485638414744248
+      health_potion_59: -5072868925149409607
+      health_potion_6: 7386857530753383631
+      health_potion_60: 7504503459414056955
+      health_potion_61: 5446125692061603312
+      health_potion_62: -1941869232598843440
+      health_potion_63: 1020301215953965219
+      health_potion_64: -1763981753039883738
+      health_potion_65: -6470460632440896201
+      health_potion_66: 57242878815652258
+      health_potion_67: -5837797245620832153
+      health_potion_68: -7058032385711565899
+      health_potion_69: 5160822392015643460
+      health_potion_7: 1731981038366517219
+      health_potion_70: -8678196526005313062
+      health_potion_71: -10266490299549718
+      health_potion_72: -8945408552302207118
+      health_potion_73: 2206444696029868920
+      health_potion_74: 3834457112584908870
+      health_potion_75: -834137387337462685
+      health_potion_76: -4845181714647312398
+      health_potion_77: -946847080637823615
+      health_potion_78: -8420955049386918941
+      health_potion_79: -6866113458184159247
+      health_potion_8: 3721298627430050112
+      health_potion_80: 8994818902802900681
+      health_potion_81: 6045978177280978734
+      health_potion_82: -8814040548049242083
+      health_potion_83: 5092644287973945739
+      health_potion_84: -2146880188777838308
+      health_potion_85: 4700822703941209611
+      health_potion_86: 1230518928901633469
+      health_potion_87: -882295857419524154
+      health_potion_88: 1665690398113568012
+      health_potion_89: -366124787765549777
+      health_potion_9: -6766292139955940780
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

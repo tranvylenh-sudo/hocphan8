@@ -1,0 +1,3146 @@
+fileFormatVersion: 2
+guid: 528e9708a3ba29345881559570772485
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5424063063424710342
+    second: villager_man_0
+  - first:
+      213: 3445556498044828698
+    second: villager_man_1
+  - first:
+      213: 4296171502266001341
+    second: villager_man_2
+  - first:
+      213: 5698914335549703075
+    second: villager_man_3
+  - first:
+      213: 4082163945591480642
+    second: villager_man_4
+  - first:
+      213: -944123662258538202
+    second: villager_man_5
+  - first:
+      213: 2968911083059957975
+    second: villager_man_6
+  - first:
+      213: -7123775659637115141
+    second: villager_man_7
+  - first:
+      213: -2910280312206628723
+    second: villager_man_8
+  - first:
+      213: -4953465186888142291
+    second: villager_man_9
+  - first:
+      213: 8591905912009847648
+    second: villager_man_10
+  - first:
+      213: 3926316144562879879
+    second: villager_man_11
+  - first:
+      213: -4183131454491345285
+    second: villager_man_12
+  - first:
+      213: -890731951982436861
+    second: villager_man_13
+  - first:
+      213: -8979034240458626363
+    second: villager_man_14
+  - first:
+      213: -4674336178872125769
+    second: villager_man_15
+  - first:
+      213: 153469182283712792
+    second: villager_man_16
+  - first:
+      213: -755782308325873852
+    second: villager_man_17
+  - first:
+      213: 591356895888619927
+    second: villager_man_18
+  - first:
+      213: 8079267273513164487
+    second: villager_man_19
+  - first:
+      213: 579181322010445990
+    second: villager_man_20
+  - first:
+      213: 7938084008403137216
+    second: villager_man_21
+  - first:
+      213: 3215637437027611515
+    second: villager_man_22
+  - first:
+      213: -4133728658081412531
+    second: villager_man_23
+  - first:
+      213: 8699520839462128585
+    second: villager_man_24
+  - first:
+      213: -6029151344975988090
+    second: villager_man_25
+  - first:
+      213: 5532923298385603143
+    second: villager_man_26
+  - first:
+      213: 671464486104176400
+    second: villager_man_27
+  - first:
+      213: -3554705824516353918
+    second: villager_man_28
+  - first:
+      213: -5549522498037859581
+    second: villager_man_29
+  - first:
+      213: 8323732433523543042
+    second: villager_man_30
+  - first:
+      213: -4839880039932477402
+    second: villager_man_31
+  - first:
+      213: 8945319385599560459
+    second: villager_man_32
+  - first:
+      213: -8995826708663187990
+    second: villager_man_33
+  - first:
+      213: 4793315368014791768
+    second: villager_man_34
+  - first:
+      213: -4323114914338540434
+    second: villager_man_35
+  - first:
+      213: -1745428233413011930
+    second: villager_man_36
+  - first:
+      213: 6878510256333486066
+    second: villager_man_37
+  - first:
+      213: 6393075960505890429
+    second: villager_man_38
+  - first:
+      213: -4428353481572087603
+    second: villager_man_39
+  - first:
+      213: 5454283203697822657
+    second: villager_man_40
+  - first:
+      213: 8746823320706139682
+    second: villager_man_41
+  - first:
+      213: -7435445912756717917
+    second: villager_man_42
+  - first:
+      213: -7701307118354671346
+    second: villager_man_43
+  - first:
+      213: -7244498686904146062
+    second: villager_man_44
+  - first:
+      213: 5900451056928244991
+    second: villager_man_45
+  - first:
+      213: -431050916208665016
+    second: villager_man_46
+  - first:
+      213: 969704508466176430
+    second: villager_man_47
+  - first:
+      213: -2994007873035286812
+    second: villager_man_48
+  - first:
+      213: -7133602607324045023
+    second: villager_man_49
+  - first:
+      213: 4668293574471386711
+    second: villager_man_50
+  - first:
+      213: 1082135139403546980
+    second: villager_man_51
+  - first:
+      213: -6735472943736016024
+    second: villager_man_52
+  - first:
+      213: 2698030984822853089
+    second: villager_man_53
+  - first:
+      213: -2815116834743877875
+    second: villager_man_54
+  - first:
+      213: 3144275232298615464
+    second: villager_man_55
+  - first:
+      213: 6066000642547193855
+    second: villager_man_56
+  - first:
+      213: 3662403683514684190
+    second: villager_man_57
+  - first:
+      213: -7171900738416976769
+    second: villager_man_58
+  - first:
+      213: -3294893150615856230
+    second: villager_man_59
+  - first:
+      213: 365471344824063065
+    second: villager_man_60
+  - first:
+      213: 7066378422006794885
+    second: villager_man_61
+  - first:
+      213: 2871955078937796441
+    second: villager_man_62
+  - first:
+      213: 7234456887240632626
+    second: villager_man_63
+  - first:
+      213: -4710304096681256878
+    second: villager_man_64
+  - first:
+      213: -5756808887133893699
+    second: villager_man_65
+  - first:
+      213: 2305375441354211685
+    second: villager_man_66
+  - first:
+      213: -8828021559152328636
+    second: villager_man_67
+  - first:
+      213: -8884463939678216124
+    second: villager_man_68
+  - first:
+      213: -4215630349310072231
+    second: villager_man_69
+  - first:
+      213: 1356113347340975075
+    second: villager_man_70
+  - first:
+      213: 4939716911884625815
+    second: villager_man_71
+  - first:
+      213: -4660156150796273848
+    second: villager_man_72
+  - first:
+      213: 8205286994242593975
+    second: villager_man_73
+  - first:
+      213: -4525182461535240282
+    second: villager_man_74
+  - first:
+      213: 703319373989201580
+    second: villager_man_75
+  - first:
+      213: -1159621459403934257
+    second: villager_man_76
+  - first:
+      213: 1863561244792072695
+    second: villager_man_77
+  - first:
+      213: -4294876603154463195
+    second: villager_man_78
+  - first:
+      213: 8982468956222476497
+    second: villager_man_79
+  - first:
+      213: 2360067224468704500
+    second: villager_man_80
+  - first:
+      213: -6683995552461375225
+    second: villager_man_81
+  - first:
+      213: -6401446478776348332
+    second: villager_man_82
+  - first:
+      213: 234637577051018387
+    second: villager_man_83
+  - first:
+      213: 7751302514851171349
+    second: villager_man_84
+  - first:
+      213: 853096169914464190
+    second: villager_man_85
+  - first:
+      213: 2406444510339793094
+    second: villager_man_86
+  - first:
+      213: -4326006680268806993
+    second: villager_man_87
+  - first:
+      213: 6559619838718796775
+    second: villager_man_88
+  - first:
+      213: 3007515813346677987
+    second: villager_man_89
+  - first:
+      213: 1441645343484863594
+    second: villager_man_90
+  - first:
+      213: 8245171693096641829
+    second: villager_man_91
+  - first:
+      213: -3929614625479064557
+    second: villager_man_92
+  - first:
+      213: 7230405104342043026
+    second: villager_man_93
+  - first:
+      213: -5139413222660401665
+    second: villager_man_94
+  - first:
+      213: -4537106722223966660
+    second: villager_man_95
+  - first:
+      213: -8969452278237926585
+    second: villager_man_96
+  - first:
+      213: 8578430167304580988
+    second: villager_man_97
+  - first:
+      213: -6988576922903267718
+    second: villager_man_98
+  - first:
+      213: -3983155646912805555
+    second: villager_man_99
+  - first:
+      213: -44689092670035799
+    second: villager_man_100
+  - first:
+      213: -5245001275914418538
+    second: villager_man_101
+  - first:
+      213: 1343300878393034191
+    second: villager_man_102
+  - first:
+      213: -4216944648317677716
+    second: villager_man_103
+  - first:
+      213: -2575915702347243851
+    second: villager_man_104
+  - first:
+      213: 4774499553794387547
+    second: villager_man_105
+  - first:
+      213: -9173828243901656711
+    second: villager_man_106
+  - first:
+      213: 3992492186719467879
+    second: villager_man_107
+  - first:
+      213: 463501576713504814
+    second: villager_man_108
+  - first:
+      213: 3296498825910025109
+    second: villager_man_109
+  - first:
+      213: -3235276279192464482
+    second: villager_man_110
+  - first:
+      213: -1084654097716422898
+    second: villager_man_111
+  - first:
+      213: 923877055154865767
+    second: villager_man_112
+  - first:
+      213: 1852877004176015988
+    second: villager_man_113
+  - first:
+      213: 4588104105148843543
+    second: villager_man_114
+  - first:
+      213: -5190480266597529999
+    second: villager_man_115
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: villager_man_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 608
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c63fb64e94264b40800000000000000
+      internalID: 5424063063424710342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_1
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 608
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c308f216311df20800000000000000
+      internalID: 3445556498044828698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 608
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7a8be18311f9b30800000000000000
+      internalID: 4296171502266001341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_3
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 608
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a342dfd46c961f40800000000000000
+      internalID: 5698914335549703075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 576
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24123e3fa72c6a830800000000000000
+      internalID: 4082163945591480642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_5
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 576
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629f907088cc5e2f0800000000000000
+      internalID: -944123662258538202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_6
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 576
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0528b66e0b33920800000000000000
+      internalID: 2968911083059957975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_7
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 576
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf671cbe7c3432d90800000000000000
+      internalID: -7123775659637115141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 544
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d886c12b97b9c97d0800000000000000
+      internalID: -2910280312206628723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_9
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 544
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d22b44838a1c14bb0800000000000000
+      internalID: -4953465186888142291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_10
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 544
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063fce4b7e49c3770800000000000000
+      internalID: 8591905912009847648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_11
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 544
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d3d802bb31d7630800000000000000
+      internalID: 3926316144562879879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 512
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eb746fa1882f5c0800000000000000
+      internalID: -4183131454491345285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_13
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 512
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e1ffb420c73a3f0800000000000000
+      internalID: -890731951982436861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_14
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 512
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cae4676eef046380800000000000000
+      internalID: -8979034240458626363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_15
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 512
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6f191d20c612fb0800000000000000
+      internalID: -4674336178872125769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 480
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8198dfd786b312200800000000000000
+      internalID: 153469182283712792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_17
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 480
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44726b0befbe285f0800000000000000
+      internalID: -755782308325873852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_18
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 480
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7993be2b6fbe43800800000000000000
+      internalID: 591356895888619927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_19
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 480
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ced03b87c25f1070800000000000000
+      internalID: 8079267273513164487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_20
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 480
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a849fef75aa90800800000000000000
+      internalID: 579181322010445990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_21
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 480
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2f31e095db92e60800000000000000
+      internalID: 7938084008403137216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_22
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 448
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b737a78363d30ac20800000000000000
+      internalID: 3215637437027611515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_23
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 448
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a8439dfab02a6c0800000000000000
+      internalID: -4133728658081412531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_24
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 448
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb8f388c18eab870800000000000000
+      internalID: 8699520839462128585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_25
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 448
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a33a9abc6245ca0800000000000000
+      internalID: -6029151344975988090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_26
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 448
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74aa1c9dc64e8cc40800000000000000
+      internalID: 5532923298385603143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_27
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 448
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017978d7465815900800000000000000
+      internalID: 671464486104176400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_28
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 416
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280d0b0e2e52baec0800000000000000
+      internalID: -3554705824516353918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_29
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 416
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b3a6fc0b22cf2b0800000000000000
+      internalID: -5549522498037859581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_30
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 416
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c81991c86d38370800000000000000
+      internalID: 8323732433523543042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_31
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 416
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62042581fba45dcb0800000000000000
+      internalID: -4839880039932477402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_32
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 416
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bc31d3698242c70800000000000000
+      internalID: 8945319385599560459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_33
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 416
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5c8293547682380800000000000000
+      internalID: -8995826708663187990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_34
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 384
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85441fe5ee6458240800000000000000
+      internalID: 4793315368014791768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_35
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 384
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6478a7e3e53104c0800000000000000
+      internalID: -4323114914338540434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_36
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 384
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626da76f44ef6c7e0800000000000000
+      internalID: -1745428233413011930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_37
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 384
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f773ac52a0657f50800000000000000
+      internalID: 6878510256333486066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_38
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 384
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76fa00d6b4c8b850800000000000000
+      internalID: 6393075960505890429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_39
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 384
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8080f88f35b82c0800000000000000
+      internalID: -4428353481572087603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_40
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 352
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbc9ccfca181bb40800000000000000
+      internalID: 5454283203697822657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_41
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 352
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226cacfa775f26970800000000000000
+      internalID: 8746823320706139682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_42
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 352
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a67187465dffc890800000000000000
+      internalID: -7435445912756717917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_43
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 352
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e095848aaf57f1590800000000000000
+      internalID: -7701307118354671346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_44
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 352
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2776b47c3de567b90800000000000000
+      internalID: -7244498686904146062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_45
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 352
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff449ce69fc92e150800000000000000
+      internalID: 5900451056928244991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_46
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 320
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e964bb979940af0800000000000000
+      internalID: -431050916208665016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_47
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 320
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1a83cdc15157d00800000000000000
+      internalID: 969704508466176430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_48
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 320
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e64201d3b52376d0800000000000000
+      internalID: -2994007873035286812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_49
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 320
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12166ad593a500d90800000000000000
+      internalID: -7133602607324045023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_50
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 320
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7560b95b54c19c040800000000000000
+      internalID: 4668293574471386711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_51
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 320
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461cd170d24840f00800000000000000
+      internalID: 1082135139403546980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_52
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 288
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8633c523b0bc682a0800000000000000
+      internalID: -6735472943736016024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_53
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 288
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed0d5bc2e4517520800000000000000
+      internalID: 2698030984822853089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_54
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 288
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f7ed76722bee8d0800000000000000
+      internalID: -2815116834743877875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_55
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 288
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2c7392aa5b2ab20800000000000000
+      internalID: 3144275232298615464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_56
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 288
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff711520273ce2450800000000000000
+      internalID: 6066000642547193855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_57
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 288
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1399f3feb873d230800000000000000
+      internalID: 3662403683514684190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_58
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 256
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c5b4ad64a487c90800000000000000
+      internalID: -7171900738416976769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_59
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 256
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b9ca8f2203642d0800000000000000
+      internalID: -3294893150615856230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_60
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 256
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95492d3704a621500800000000000000
+      internalID: 365471344824063065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_61
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 256
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a433c4cb1d01260800000000000000
+      internalID: 7066378422006794885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_62
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 256
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f57f29deb3bd720800000000000000
+      internalID: 2871955078937796441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_63
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 256
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2392bda8534f56460800000000000000
+      internalID: 7234456887240632626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_64
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 224
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2581f3d5163a1aeb0800000000000000
+      internalID: -4710304096681256878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_65
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 224
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb829a61d4bb10b0800000000000000
+      internalID: -5756808887133893699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_66
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 224
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561c3dfdfb65eff10800000000000000
+      internalID: 2305375441354211685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_67
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 224
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4404c313a219c7580800000000000000
+      internalID: -8828021559152328636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_68
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 224
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44066b76e1b04b480800000000000000
+      internalID: -8884463939678216124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_69
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 224
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a640d58821f75c0800000000000000
+      internalID: -4215630349310072231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_70
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 192
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebbc6787e1e1d210800000000000000
+      internalID: 1356113347340975075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_71
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 192
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7976fdf0c566d8440800000000000000
+      internalID: 4939716911884625815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_72
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 192
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847bfe1ebacc35fb0800000000000000
+      internalID: -4660156150796273848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_73
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 192
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b466fb3c090fd170800000000000000
+      internalID: 8205286994242593975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_74
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 192
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af3d54d6825331c0800000000000000
+      internalID: -4525182461535240282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_75
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 192
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6c64a8e31b2c900800000000000000
+      internalID: 703319373989201580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_76
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 160
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc5fe463d6238efe0800000000000000
+      internalID: -1159621459403934257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_77
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 160
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9240d1413bcd910800000000000000
+      internalID: 1863561244792072695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_78
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 160
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52687d21c788564c0800000000000000
+      internalID: -4294876603154463195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_79
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 160
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d05d9dace328ac70800000000000000
+      internalID: 8982468956222476497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_80
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 160
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fccf70f2a4a0c020800000000000000
+      internalID: 2360067224468704500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_81
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 160
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709bf37557dad33a0800000000000000
+      internalID: -6683995552461375225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_82
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 128
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4515cd7085e7927a0800000000000000
+      internalID: -6401446478776348332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_83
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 128
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394951712a9914300800000000000000
+      internalID: 234637577051018387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_84
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 128
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ccb40b198229b60800000000000000
+      internalID: 7751302514851171349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_85
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 128
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb77ff6527ec6db00800000000000000
+      internalID: 853096169914464190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_86
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 128
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c00e724888656120800000000000000
+      internalID: 2406444510339793094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_87
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 128
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa46c9e28dfe6f3c0800000000000000
+      internalID: -4326006680268806993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_88
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 96
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3607c2d73780b50800000000000000
+      internalID: 6559619838718796775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_89
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 96
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e416ee92b7dcb920800000000000000
+      internalID: 3007515813346677987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_90
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 96
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64e28e3dc0c10410800000000000000
+      internalID: 1441645343484863594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_91
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 96
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525a12758fbbc6270800000000000000
+      internalID: 8245171693096641829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_92
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 96
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314042071543779c0800000000000000
+      internalID: -3929614625479064557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_93
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 96
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2998a72522f875460800000000000000
+      internalID: 7230405104342043026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_94
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 96
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5916d57e22da8b0800000000000000
+      internalID: -5139413222660401665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_95
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 64
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36bdc98975f801c0800000000000000
+      internalID: -4537106722223966660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_96
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 64
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b6fc5dcaa168380800000000000000
+      internalID: -8969452278237926585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_97
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 64
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f2fa469c4bc0770800000000000000
+      internalID: 8578430167304580988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_98
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 64
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76bbd0d056930f90800000000000000
+      internalID: -6988576922903267718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_99
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 64
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45cba4fa0df8b8c0800000000000000
+      internalID: -3983155646912805555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_100
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 64
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8611ac18b316ff0800000000000000
+      internalID: -44689092670035799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_101
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 64
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69686a6f0230637b0800000000000000
+      internalID: -5245001275914418538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_102
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 32
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc54613280d54a210800000000000000
+      internalID: 1343300878393034191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_103
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 32
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f4a874f276a75c0800000000000000
+      internalID: -4216944648317677716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_104
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 32
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bedd360152804cd0800000000000000
+      internalID: -2575915702347243851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_105
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 32
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5eec2c3c0e624240800000000000000
+      internalID: 4774499553794387547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_106
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 32
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971dbc331d300b080800000000000000
+      internalID: -9173828243901656711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_107
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 32
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769bfed9d7e286730800000000000000
+      internalID: 3992492186719467879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_108
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 32
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2887d07a30be6600800000000000000
+      internalID: 463501576713504814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_109
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 0
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59bfbd077348fbd20800000000000000
+      internalID: 3296498825910025109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_110
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 0
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e935c748d5df913d0800000000000000
+      internalID: -3235276279192464482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_111
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 0
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e07d07948d882f0f0800000000000000
+      internalID: -1084654097716422898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_112
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 0
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766c3a8694542dc00800000000000000
+      internalID: 923877055154865767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_113
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 0
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472c66e71ddb6b910800000000000000
+      internalID: 1852877004176015988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_114
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 0
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71688e3ff583caf30800000000000000
+      internalID: 4588104105148843543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: villager_man_115
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 0
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17687c7a2b5b7f7b0800000000000000
+      internalID: -5190480266597529999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      villager_man_0: 5424063063424710342
+      villager_man_1: 3445556498044828698
+      villager_man_10: 8591905912009847648
+      villager_man_100: -44689092670035799
+      villager_man_101: -5245001275914418538
+      villager_man_102: 1343300878393034191
+      villager_man_103: -4216944648317677716
+      villager_man_104: -2575915702347243851
+      villager_man_105: 4774499553794387547
+      villager_man_106: -9173828243901656711
+      villager_man_107: 3992492186719467879
+      villager_man_108: 463501576713504814
+      villager_man_109: 3296498825910025109
+      villager_man_11: 3926316144562879879
+      villager_man_110: -3235276279192464482
+      villager_man_111: -1084654097716422898
+      villager_man_112: 923877055154865767
+      villager_man_113: 1852877004176015988
+      villager_man_114: 4588104105148843543
+      villager_man_115: -5190480266597529999
+      villager_man_12: -4183131454491345285
+      villager_man_13: -890731951982436861
+      villager_man_14: -8979034240458626363
+      villager_man_15: -4674336178872125769
+      villager_man_16: 153469182283712792
+      villager_man_17: -755782308325873852
+      villager_man_18: 591356895888619927
+      villager_man_19: 8079267273513164487
+      villager_man_2: 4296171502266001341
+      villager_man_20: 579181322010445990
+      villager_man_21: 7938084008403137216
+      villager_man_22: 3215637437027611515
+      villager_man_23: -4133728658081412531
+      villager_man_24: 8699520839462128585
+      villager_man_25: -6029151344975988090
+      villager_man_26: 5532923298385603143
+      villager_man_27: 671464486104176400
+      villager_man_28: -3554705824516353918
+      villager_man_29: -5549522498037859581
+      villager_man_3: 5698914335549703075
+      villager_man_30: 8323732433523543042
+      villager_man_31: -4839880039932477402
+      villager_man_32: 8945319385599560459
+      villager_man_33: -8995826708663187990
+      villager_man_34: 4793315368014791768
+      villager_man_35: -4323114914338540434
+      villager_man_36: -1745428233413011930
+      villager_man_37: 6878510256333486066
+      villager_man_38: 6393075960505890429
+      villager_man_39: -4428353481572087603
+      villager_man_4: 4082163945591480642
+      villager_man_40: 5454283203697822657
+      villager_man_41: 8746823320706139682
+      villager_man_42: -7435445912756717917
+      villager_man_43: -7701307118354671346
+      villager_man_44: -7244498686904146062
+      villager_man_45: 5900451056928244991
+      villager_man_46: -431050916208665016
+      villager_man_47: 969704508466176430
+      villager_man_48: -2994007873035286812
+      villager_man_49: -7133602607324045023
+      villager_man_5: -944123662258538202
+      villager_man_50: 4668293574471386711
+      villager_man_51: 1082135139403546980
+      villager_man_52: -6735472943736016024
+      villager_man_53: 2698030984822853089
+      villager_man_54: -2815116834743877875
+      villager_man_55: 3144275232298615464
+      villager_man_56: 6066000642547193855
+      villager_man_57: 3662403683514684190
+      villager_man_58: -7171900738416976769
+      villager_man_59: -3294893150615856230
+      villager_man_6: 2968911083059957975
+      villager_man_60: 365471344824063065
+      villager_man_61: 7066378422006794885
+      villager_man_62: 2871955078937796441
+      villager_man_63: 7234456887240632626
+      villager_man_64: -4710304096681256878
+      villager_man_65: -5756808887133893699
+      villager_man_66: 2305375441354211685
+      villager_man_67: -8828021559152328636
+      villager_man_68: -8884463939678216124
+      villager_man_69: -4215630349310072231
+      villager_man_7: -7123775659637115141
+      villager_man_70: 1356113347340975075
+      villager_man_71: 4939716911884625815
+      villager_man_72: -4660156150796273848
+      villager_man_73: 8205286994242593975
+      villager_man_74: -4525182461535240282
+      villager_man_75: 703319373989201580
+      villager_man_76: -1159621459403934257
+      villager_man_77: 1863561244792072695
+      villager_man_78: -4294876603154463195
+      villager_man_79: 8982468956222476497
+      villager_man_8: -2910280312206628723
+      villager_man_80: 2360067224468704500
+      villager_man_81: -6683995552461375225
+      villager_man_82: -6401446478776348332
+      villager_man_83: 234637577051018387
+      villager_man_84: 7751302514851171349
+      villager_man_85: 853096169914464190
+      villager_man_86: 2406444510339793094
+      villager_man_87: -4326006680268806993
+      villager_man_88: 6559619838718796775
+      villager_man_89: 3007515813346677987
+      villager_man_9: -4953465186888142291
+      villager_man_90: 1441645343484863594
+      villager_man_91: 8245171693096641829
+      villager_man_92: -3929614625479064557
+      villager_man_93: 7230405104342043026
+      villager_man_94: -5139413222660401665
+      villager_man_95: -4537106722223966660
+      villager_man_96: -8969452278237926585
+      villager_man_97: 8578430167304580988
+      villager_man_98: -6988576922903267718
+      villager_man_99: -3983155646912805555
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

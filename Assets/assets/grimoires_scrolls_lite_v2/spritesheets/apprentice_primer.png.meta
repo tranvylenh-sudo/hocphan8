@@ -1,0 +1,1924 @@
+fileFormatVersion: 2
+guid: 1a24aad2758bd52418d3150fb904f874
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8764011503955077139
+    second: apprentice_primer_0
+  - first:
+      213: 9092271673904044880
+    second: apprentice_primer_1
+  - first:
+      213: -5629246941121461337
+    second: apprentice_primer_2
+  - first:
+      213: -5598120916116022042
+    second: apprentice_primer_3
+  - first:
+      213: -3025561142503273280
+    second: apprentice_primer_4
+  - first:
+      213: -2784839366433197156
+    second: apprentice_primer_5
+  - first:
+      213: -3967613536855308460
+    second: apprentice_primer_6
+  - first:
+      213: 3399885264711766136
+    second: apprentice_primer_7
+  - first:
+      213: 4297096858083164736
+    second: apprentice_primer_8
+  - first:
+      213: -1387749823811937908
+    second: apprentice_primer_9
+  - first:
+      213: 9139548608117128381
+    second: apprentice_primer_10
+  - first:
+      213: -311817997444089892
+    second: apprentice_primer_11
+  - first:
+      213: 4518900844710989648
+    second: apprentice_primer_12
+  - first:
+      213: -7760350675813745258
+    second: apprentice_primer_13
+  - first:
+      213: 3466246027058173114
+    second: apprentice_primer_14
+  - first:
+      213: 8869471413650656459
+    second: apprentice_primer_15
+  - first:
+      213: 33479591330563646
+    second: apprentice_primer_16
+  - first:
+      213: -8420550247472986380
+    second: apprentice_primer_17
+  - first:
+      213: -5163816582218531770
+    second: apprentice_primer_18
+  - first:
+      213: -2479229783084689363
+    second: apprentice_primer_19
+  - first:
+      213: 3909806072914719883
+    second: apprentice_primer_20
+  - first:
+      213: 2490863598354621870
+    second: apprentice_primer_21
+  - first:
+      213: 5905379397492648586
+    second: apprentice_primer_22
+  - first:
+      213: 479996726126325598
+    second: apprentice_primer_23
+  - first:
+      213: 581460931403631275
+    second: apprentice_primer_24
+  - first:
+      213: 2653211258017715660
+    second: apprentice_primer_25
+  - first:
+      213: 4793473838943205093
+    second: apprentice_primer_26
+  - first:
+      213: 3456086697684657366
+    second: apprentice_primer_27
+  - first:
+      213: 5124761482273722294
+    second: apprentice_primer_28
+  - first:
+      213: -8414606043153157837
+    second: apprentice_primer_29
+  - first:
+      213: -3297126853904809650
+    second: apprentice_primer_30
+  - first:
+      213: 72472950584798832
+    second: apprentice_primer_31
+  - first:
+      213: 4800612572624115552
+    second: apprentice_primer_32
+  - first:
+      213: 98302718093771613
+    second: apprentice_primer_33
+  - first:
+      213: -8263410466651042384
+    second: apprentice_primer_34
+  - first:
+      213: -2612597294107454077
+    second: apprentice_primer_35
+  - first:
+      213: -7948352252653777495
+    second: apprentice_primer_36
+  - first:
+      213: -6484963412148643719
+    second: apprentice_primer_37
+  - first:
+      213: 1071539170827031161
+    second: apprentice_primer_38
+  - first:
+      213: -3553387868092122166
+    second: apprentice_primer_39
+  - first:
+      213: 8207999986571062023
+    second: apprentice_primer_40
+  - first:
+      213: -6925957381483259536
+    second: apprentice_primer_41
+  - first:
+      213: -4048270680790493954
+    second: apprentice_primer_42
+  - first:
+      213: 8168327361881089146
+    second: apprentice_primer_43
+  - first:
+      213: -2045064844775139615
+    second: apprentice_primer_44
+  - first:
+      213: -444466673400895621
+    second: apprentice_primer_45
+  - first:
+      213: 2247205636783700390
+    second: apprentice_primer_46
+  - first:
+      213: 3983881627490941128
+    second: apprentice_primer_47
+  - first:
+      213: 2548679206761730130
+    second: apprentice_primer_48
+  - first:
+      213: -4039344897567703759
+    second: apprentice_primer_49
+  - first:
+      213: 328072698490085978
+    second: apprentice_primer_50
+  - first:
+      213: -3911531423800220194
+    second: apprentice_primer_51
+  - first:
+      213: -6888632850229270310
+    second: apprentice_primer_52
+  - first:
+      213: -2958889806128797113
+    second: apprentice_primer_53
+  - first:
+      213: 2153259738180659822
+    second: apprentice_primer_54
+  - first:
+      213: -384044912729783426
+    second: apprentice_primer_55
+  - first:
+      213: 6110040168624291226
+    second: apprentice_primer_56
+  - first:
+      213: 2396644716200318397
+    second: apprentice_primer_57
+  - first:
+      213: -5672664000763480484
+    second: apprentice_primer_58
+  - first:
+      213: -2724680580987356417
+    second: apprentice_primer_59
+  - first:
+      213: 4443574519734606669
+    second: apprentice_primer_60
+  - first:
+      213: -2567002727963328349
+    second: apprentice_primer_61
+  - first:
+      213: -5123715541533967941
+    second: apprentice_primer_62
+  - first:
+      213: 755995424685217194
+    second: apprentice_primer_63
+  - first:
+      213: -1414119955710194078
+    second: apprentice_primer_64
+  - first:
+      213: -456282612504689661
+    second: apprentice_primer_65
+  - first:
+      213: -8679997103618494463
+    second: apprentice_primer_66
+  - first:
+      213: 4827473703468262964
+    second: apprentice_primer_67
+  - first:
+      213: -1178272786804881897
+    second: apprentice_primer_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: apprentice_primer_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 346
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318eda4770600a970800000000000000
+      internalID: 8764011503955077139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_1
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 347
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b956c1aec3e2e70800000000000000
+      internalID: 9092271673904044880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_2
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 347
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a340896bb5e0e1b0800000000000000
+      internalID: -5629246941121461337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_3
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 346
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec5839dfaa7f42b0800000000000000
+      internalID: -5598120916116022042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_4
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 345
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc0ed6cb2c0306d0800000000000000
+      internalID: -3025561142503273280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_5
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 345
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93b937d9534a59d0800000000000000
+      internalID: -2784839366433197156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_6
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 337
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45745b1728430f8c0800000000000000
+      internalID: -3967613536855308460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_7
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 337
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870da3882a1de2f20800000000000000
+      internalID: 3399885264711766136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_8
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 337
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0428e7f43da52ab30800000000000000
+      internalID: 4297096858083164736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_9
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 337
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89149a43e8bdbce0800000000000000
+      internalID: -1387749823811937908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_10
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 337
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbcbc32290336de70800000000000000
+      internalID: 9139548608117128381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 337
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd775c3fe233cabf0800000000000000
+      internalID: -311817997444089892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_12
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 298
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f0638406c56be30800000000000000
+      internalID: 4518900844710989648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_13
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 299
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69db8ab2d22bd4490800000000000000
+      internalID: -7760350675813745258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_14
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 297
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab459ea85649a1030800000000000000
+      internalID: 3466246027058173114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 289
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc012c1241b61b70800000000000000
+      internalID: 8869471413650656459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_16
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 289
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36cb7cc281f67000800000000000000
+      internalID: 33479591330563646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_17
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 289
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f68b06f922342b80800000000000000
+      internalID: -8420550247472986380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_18
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 289
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cb7937d207658b0800000000000000
+      internalID: -5163816582218531770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_19
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 289
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d281ba6d5a1089dd0800000000000000
+      internalID: -2479229783084689363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_20
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 289
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b843fb488eb624630800000000000000
+      internalID: 3909806072914719883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_21
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 241
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5e0ebde33519220800000000000000
+      internalID: 2490863598354621870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_22
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 241
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8aa573264f14f150800000000000000
+      internalID: 5905379397492648586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_23
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 241
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f2c12ba7a49a600800000000000000
+      internalID: 479996726126325598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_24
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 241
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baac41be2a3c11800800000000000000
+      internalID: 581460931403631275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 241
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc59634f49912d420800000000000000
+      internalID: 2653211258017715660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_26
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 241
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e676524f07d58240800000000000000
+      internalID: 4793473838943205093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_27
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 193
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d462785a8c76ff20800000000000000
+      internalID: 3456086697684657366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_28
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 193
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf878d7a6fce1740800000000000000
+      internalID: 5124761482273722294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_29
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 193
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3313001e260593b80800000000000000
+      internalID: -8414606043153157837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_30
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 193
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e414a9568904e32d0800000000000000
+      internalID: -3297126853904809650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_31
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 193
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07e6e6bb3c9710100800000000000000
+      internalID: 72472950584798832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_32
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 193
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067d88733b33f9240800000000000000
+      internalID: 4800612572624115552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_33
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 193
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d534f602dcd3d5100800000000000000
+      internalID: 98302718093771613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_34
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 193
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bd050646f7725d80800000000000000
+      internalID: -8263410466651042384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_35
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 187
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38514976a903ebbd0800000000000000
+      internalID: -2612597294107454077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_36
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 145
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad45e60db7c1b190800000000000000
+      internalID: -7948352252653777495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_37
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 145
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978997da228c006a0800000000000000
+      internalID: -6484963412148643719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_38
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 145
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972df08d23fdede00800000000000000
+      internalID: 1071539170827031161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_39
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 145
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbbf258f84dfaec0800000000000000
+      internalID: -3553387868092122166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_40
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 145
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70baafbff7ca8e170800000000000000
+      internalID: 8207999986571062023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_41
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 145
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0791233f47e02ef90800000000000000
+      internalID: -6925957381483259536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_42
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 145
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef49ad4b347a1d7c0800000000000000
+      internalID: -4048270680790493954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_43
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 145
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74a60e357abb5170800000000000000
+      internalID: 8168327361881089146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_44
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 145
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6d980eb587e93e0800000000000000
+      internalID: -2045064844775139615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_45
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 145
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77a0795aefe4d9f0800000000000000
+      internalID: -444466673400895621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 97
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a97fb5de9daf2f10800000000000000
+      internalID: 2247205636783700390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_47
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 97
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c87dc19b37994730800000000000000
+      internalID: 3983881627490941128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_48
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 97
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250157d2c3abe5320800000000000000
+      internalID: 2548679206761730130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_49
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 104
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13db03f873d51f7c0800000000000000
+      internalID: -4039344897567703759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_50
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 105
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52610e816c8d8400800000000000000
+      internalID: 328072698490085978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_51
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 106
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed52c9ce4e277b9c0800000000000000
+      internalID: -3911531423800220194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_52
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 71
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad86ff59be8a660a0800000000000000
+      internalID: -6888632850229270310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_53
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 97
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a2b20f569efe6d0800000000000000
+      internalID: -2958889806128797113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_54
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 97
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6aa86bc25ae1ed10800000000000000
+      internalID: 2153259738180659822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_55
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 49
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7302f6cf299baaf0800000000000000
+      internalID: -384044912729783426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_56
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 97
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9df73639293bc450800000000000000
+      internalID: 6110040168624291226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_57
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 61
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5dfe1eba7924120800000000000000
+      internalID: 2396644716200318397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_58
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 49
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56b8587526a641b0800000000000000
+      internalID: -5672664000763480484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_59
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 49
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaf7d3927dff2ad0800000000000000
+      internalID: -2724680580987356417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_60
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 49
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b12cd8b7fbaad30800000000000000
+      internalID: 4443574519734606669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_61
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a089469e9c206cd0800000000000000
+      internalID: -2567002727963328349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_62
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 49
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb938b09cd7e4e8b0800000000000000
+      internalID: -5123715541533967941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_63
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 0
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5de2455d5dd7a00800000000000000
+      internalID: 755995424685217194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_64
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 49
+        width: 21
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e4a128469006ce0800000000000000
+      internalID: -1414119955710194078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_65
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3048874a165faa9f0800000000000000
+      internalID: -456282612504689661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_66
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 1
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10076637f947a8780800000000000000
+      internalID: -8679997103618494463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_67
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 1
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436e3c991c1aef240800000000000000
+      internalID: 4827473703468262964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: apprentice_primer_68
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1
+        width: 27
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7164cf5a42fe5afe0800000000000000
+      internalID: -1178272786804881897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      apprentice_primer_0: 8764011503955077139
+      apprentice_primer_1: 9092271673904044880
+      apprentice_primer_10: 9139548608117128381
+      apprentice_primer_11: -311817997444089892
+      apprentice_primer_12: 4518900844710989648
+      apprentice_primer_13: -7760350675813745258
+      apprentice_primer_14: 3466246027058173114
+      apprentice_primer_15: 8869471413650656459
+      apprentice_primer_16: 33479591330563646
+      apprentice_primer_17: -8420550247472986380
+      apprentice_primer_18: -5163816582218531770
+      apprentice_primer_19: -2479229783084689363
+      apprentice_primer_2: -5629246941121461337
+      apprentice_primer_20: 3909806072914719883
+      apprentice_primer_21: 2490863598354621870
+      apprentice_primer_22: 5905379397492648586
+      apprentice_primer_23: 479996726126325598
+      apprentice_primer_24: 581460931403631275
+      apprentice_primer_25: 2653211258017715660
+      apprentice_primer_26: 4793473838943205093
+      apprentice_primer_27: 3456086697684657366
+      apprentice_primer_28: 5124761482273722294
+      apprentice_primer_29: -8414606043153157837
+      apprentice_primer_3: -5598120916116022042
+      apprentice_primer_30: -3297126853904809650
+      apprentice_primer_31: 72472950584798832
+      apprentice_primer_32: 4800612572624115552
+      apprentice_primer_33: 98302718093771613
+      apprentice_primer_34: -8263410466651042384
+      apprentice_primer_35: -2612597294107454077
+      apprentice_primer_36: -7948352252653777495
+      apprentice_primer_37: -6484963412148643719
+      apprentice_primer_38: 1071539170827031161
+      apprentice_primer_39: -3553387868092122166
+      apprentice_primer_4: -3025561142503273280
+      apprentice_primer_40: 8207999986571062023
+      apprentice_primer_41: -6925957381483259536
+      apprentice_primer_42: -4048270680790493954
+      apprentice_primer_43: 8168327361881089146
+      apprentice_primer_44: -2045064844775139615
+      apprentice_primer_45: -444466673400895621
+      apprentice_primer_46: 2247205636783700390
+      apprentice_primer_47: 3983881627490941128
+      apprentice_primer_48: 2548679206761730130
+      apprentice_primer_49: -4039344897567703759
+      apprentice_primer_5: -2784839366433197156
+      apprentice_primer_50: 328072698490085978
+      apprentice_primer_51: -3911531423800220194
+      apprentice_primer_52: -6888632850229270310
+      apprentice_primer_53: -2958889806128797113
+      apprentice_primer_54: 2153259738180659822
+      apprentice_primer_55: -384044912729783426
+      apprentice_primer_56: 6110040168624291226
+      apprentice_primer_57: 2396644716200318397
+      apprentice_primer_58: -5672664000763480484
+      apprentice_primer_59: -2724680580987356417
+      apprentice_primer_6: -3967613536855308460
+      apprentice_primer_60: 4443574519734606669
+      apprentice_primer_61: -2567002727963328349
+      apprentice_primer_62: -5123715541533967941
+      apprentice_primer_63: 755995424685217194
+      apprentice_primer_64: -1414119955710194078
+      apprentice_primer_65: -456282612504689661
+      apprentice_primer_66: -8679997103618494463
+      apprentice_primer_67: 4827473703468262964
+      apprentice_primer_68: -1178272786804881897
+      apprentice_primer_7: 3399885264711766136
+      apprentice_primer_8: 4297096858083164736
+      apprentice_primer_9: -1387749823811937908
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
